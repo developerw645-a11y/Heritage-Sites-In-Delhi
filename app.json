@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Delhi Heritage Explorer",
+    "slug": "delhi-heritage-explorer",
+    "scheme": "delhiheritage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Delhi Heritage Explorer to show nearby heritage places while you use the app."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "android": {
+      "package": "org.delhiheritage.explorer"
+    }
+  }
+}
