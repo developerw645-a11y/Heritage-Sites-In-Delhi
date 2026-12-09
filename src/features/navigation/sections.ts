@@ -71,15 +71,6 @@ export const appSections: readonly AppSection[] = [
     setup:
       "Available now: five source-backed, 20-question heritage quiz parts. No account or sign-in required.",
   },
-  {
-    slug: "planner",
-    title: "Smart Trip Planner",
-    description: "Build a visit plan using verified route and travel data.",
-    icon: "navigate-outline",
-    status: "planned",
-    setup:
-      "Requires a routing provider for real distances and directions; keys and provider choice are not configured.",
-  },
 ] as const;
 
 export const appSectionBySlug = new Map(
